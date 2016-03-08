@@ -1,1 +1,1 @@
-Welcome to the fk-android-batchnetworking wiki!
+Welcome to the fk-android-batching wiki!
