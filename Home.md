@@ -2,7 +2,7 @@ Welcome to the fk-android-batching wiki!
 
 BatchManager : It is the entry point to the library, where in the client will use the instance of the batch manager to push in data to the library for batching.
 
-BatchingStrategy : It is an interface, where all the batching logic comes in. The library has 4 batching strategies on its own, or the client can implement the interface, and provide his/her own logic for batching.
+[**Batching Strategy**](https://github.com/Flipkart/fk-android-batchnetworking/wiki/Batching-Strategy) : It is an interface, wherein the BatchingStrategy must implement this interface and override all it's methods.
 
 PersistenceStrategy : It is an interface, where all the persistence logic comes in. The library has 3 persistence strategies on its own, or the client can provide his/her own persistence layer to persist the events, just to make sure that there is no loss of events (in case of app crash)
 
