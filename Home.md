@@ -1,4 +1,4 @@
-Welcome to the fk-android-batching wiki!
+###Welcome to the fk-android-batching wiki!
 
 BatchManager : It is the entry point to the library, where in the client will use the instance of the batch manager to push in data to the library for batching.
 
