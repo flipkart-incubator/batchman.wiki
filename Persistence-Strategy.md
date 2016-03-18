@@ -34,3 +34,7 @@ Following are the different types of Persistence Strategies that are provided by
 * **TapePersistenceStrategy** : The TapePersistenceStrategy uses the queue file to store the events.
 
    * `public TapePersistenceStrategy(String filePath, SerializationStrategy<E, ? extends Batch> serializationStrategy)` : It takes in the filePath to create a file to store events. This file is used by the queue file which in turn will store the events.
+
+* **TagBasedPersistenceStrategy** : The TagBasedPersistenceStrategy which implements the PersistenceStrategy interface, will have a specific persistence strategy for specific tags. So each different tags can have different persistence strategy.
+
+   * `public TagBasedPersistenceStrategy(Tag tag, PersistenceStrategy<E> persistenceStrategy)` : The constructor takes in the tag and its respective persistence strategy, and in turn it will route the data for a specific tag to its persistence strategy. 
