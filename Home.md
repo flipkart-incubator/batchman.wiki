@@ -4,7 +4,7 @@ BatchManager : It is the entry point to the library, where in the client will us
 
 [**Batching Strategy**](https://github.com/Flipkart/fk-android-batchnetworking/wiki/Batching-Strategy) : It is an interface, wherein the BatchingStrategy must implement this interface and override all it's methods.
 
-PersistenceStrategy : It is an interface, where all the persistence logic comes in. The library has 3 persistence strategies on its own, or the client can provide his/her own persistence layer to persist the events, just to make sure that there is no loss of events (in case of app crash)
+[**PersistenceStrategy**](https://github.com/Flipkart/fk-android-batchnetworking/wiki/Persistence-Strategy) : It is an interface, where all the persistence logic comes in. The library has 3 persistence strategies on its own, or the client can provide his/her own persistence layer to persist the events, just to make sure that there is no loss of events (in case of app crash)
 
 OnBatchReadyListener : It is a interface, which gives a callback, whenever the batch is ready. The client can consume the batch, and can make a network call to the server. There are various types of OnBatchReadyListener which will be discussed later.
 
