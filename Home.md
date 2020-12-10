@@ -1,4 +1,4 @@
-###Welcome to the fk-android-batching wiki!
+### Welcome to the fk-android-batching wiki!
 
 BatchManager : It is the entry point to the library, where in the client will use the instance of the batch manager to push in data to the library for batching.
 
@@ -9,5 +9,3 @@ BatchManager : It is the entry point to the library, where in the client will us
 [**OnBatchReadyListener**](https://github.com/Flipkart/fk-android-batchnetworking/wiki/OnBatchReadyListener) : It is a interface, which gives a callback, whenever the batch is ready. The client can consume the batch, and can make a network call to the server. There are various types of OnBatchReadyListener which will be discussed later.
 
 [**Data**](https://github.com/Flipkart/fk-android-batchnetworking/wiki/Data) : It is an abstract class, wherein the client will need to extend this class for his events.
-
-####See pages in the right for in-depth details of the library
